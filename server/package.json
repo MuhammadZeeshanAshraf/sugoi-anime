@@ -4,9 +4,9 @@
   "description": "Sugoi Anime",
   "main": "index.js",
   "scripts": {
-    "start": "node ./build/index.js",
-    "dev": "tsc-watch --onSuccess \"node ./build/index.js\"",
-    "build": "tsc"
+    "start": "node init && node ./build/index.js",
+    "dev": "node init && tsc-watch --onSuccess \"node ./build/index.js\"",
+    "build": "node init && tsc"
   },
   "keywords": [
     "Anime",
